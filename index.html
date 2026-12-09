@@ -1,1 +1,153 @@
 
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026年 サークル夏合宿のしおり</title>
+  <style>
+    :root {
+      --primary: #2563eb;
+      --primary-light: #eff6ff;
+      --text: #1f2937;
+      --text-muted: #6b7280;
+      --bg: #f3f4f6;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans JP", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    /* トップのメインビジュアル */
+    .hero {
+      background: linear-gradient(135deg, #1d4ed8, #3b82f6);
+      color: white;
+      padding: 48px 20px;
+      text-align: center;
+    }
+    .hero .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.2);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      margin-bottom: 12px;
+    }
+    .hero h1 { font-size: 1.8rem; margin-bottom: 12px; }
+    .hero p { font-size: 0.95rem; opacity: 0.95; }
+
+    .container {
+      max-width: 600px;
+      margin: -24px auto 40px;
+      padding: 0 16px;
+    }
+
+    /* 概要カード */
+    .card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08);
+    }
+    .card h2 {
+      font-size: 1.1rem;
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+    .info-list { list-style: none; font-size: 0.95rem; }
+    .info-list li { padding: 6px 0; border-bottom: 1px solid #f3f4f6; }
+    .info-list li:last-child { border-bottom: none; }
+    .info-list span { color: var(--text-muted); display: inline-block; width: 80px; }
+
+    /* 各ページへのメニューボタン */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .menu-btn {
+      display: flex;
+      align-items: center;
+      background: var(--card);
+      padding: 18px 20px;
+      border-radius: 14px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: bold;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.06);
+      transition: transform 0.15s;
+    }
+    .menu-btn:active { transform: scale(0.98); }
+    .menu-icon {
+      font-size: 1.5rem;
+      margin-right: 16px;
+      background: var(--primary-light);
+      width: 44px;
+      height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+    }
+    .menu-text { flex: 1; }
+    .menu-sub { display: block; font-size: 0.8rem; font-weight: normal; color: var(--text-muted); }
+    .arrow { color: var(--primary); font-weight: bold; }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="badge">2026 SUMMER CAMP</div>
+    <h1>🏕️ サークル夏合宿のしおり</h1>
+    <p>みんなで最高の思い出を作ろう！</p>
+  </header>
+
+  <main class="container">
+    <!-- 基本情報 -->
+    <section class="card">
+      <h2>📌 合宿の概要</h2>
+      <ul class="info-list">
+        <li><span>日程</span>2026年8月15日(土) 〜 17日(月)</li>
+        <li><span>集合</span>8月15日 08:30 〇〇駅 改札前</li>
+        <li><span>宿泊先</span>〇〇高原ロッジ</li>
+        <li><span>参加費</span>15,000円（当日朝に回収）</li>
+      </ul>
+    </section>
+
+    <!-- 各ページへのリンク -->
+    <nav class="menu-grid">
+      <a href="schedule.html" class="menu-btn">
+        <div class="menu-icon">🕒</div>
+        <div class="menu-text">
+          タイムスケジュール
+          <span class="menu-sub">1日目〜3日目の予定表</span>
+        </div>
+        <div class="arrow">→</div>
+      </a>
+
+      <a href="items.html" class="menu-btn">
+        <div class="menu-icon">🎒</div>
+        <div class="menu-text">
+          持ち物リスト
+          <span class="menu-sub">必須アイテム・あると便利なもの</span>
+        </div>
+        <div class="arrow">→</div>
+      </a>
+
+      <a href="info.html" class="menu-btn">
+        <div class="menu-icon">🏨</div>
+        <div class="menu-text">
+          宿・緊急連絡先
+          <span class="menu-sub">アクセス・部屋割り・注意事項</span>
+        </div>
+        <div class="arrow">→</div>
+      </a>
+    </nav>
+  </main>
+
+</body>
+</html>
