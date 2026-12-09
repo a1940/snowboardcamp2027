@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>2027年 サークル冬合宿のしおり</title>
+  <title>Snowboard Camp 2027</title>
   <style>
     :root {
       --primary: #0284c7;
@@ -24,7 +24,7 @@
     .hero {
       background: linear-gradient(135deg, #1e3a8a, #0284c7);
       color: white;
-      padding: 48px 20px;
+      padding: 56px 20px 64px;
       text-align: center;
     }
     .hero .badge {
@@ -36,97 +36,84 @@
       letter-spacing: 0.08em;
       margin-bottom: 12px;
     }
-    .hero h1 { font-size: 1.8rem; margin-bottom: 12px; }
+    .hero h1 {
+      font-size: 1.85rem;
+      letter-spacing: 0.03em;
+      margin-bottom: 10px;
+    }
     .hero p { font-size: 0.95rem; opacity: 0.95; }
 
     .container {
       max-width: 600px;
-      margin: -24px auto 40px;
+      margin: -28px auto 40px;
       padding: 0 16px;
     }
-
-    /* 概要カード */
-    .card {
-      background: var(--card);
-      border-radius: 16px;
-      padding: 24px;
-      margin-bottom: 20px;
-      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08);
-    }
-    .card h2 {
-      font-size: 1.1rem;
-      color: var(--primary);
-      letter-spacing: 0.05em;
-      margin-bottom: 12px;
-    }
-    .info-list { list-style: none; font-size: 0.95rem; }
-    .info-list li { padding: 6px 0; border-bottom: 1px solid #f1f5f9; }
-    .info-list li:last-child { border-bottom: none; }
-    .info-list span { color: var(--text-muted); display: inline-block; width: 80px; }
 
     /* 各ページへのメニューボタン */
     .menu-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 12px;
+      gap: 14px;
     }
     .menu-btn {
       display: flex;
       align-items: center;
       background: var(--card);
-      padding: 18px 20px;
-      border-radius: 14px;
+      padding: 20px;
+      border-radius: 16px;
       text-decoration: none;
       color: var(--text);
       font-weight: bold;
-      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.06);
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08);
       transition: transform 0.15s;
     }
     .menu-btn:active { transform: scale(0.98); }
     .menu-icon {
-      font-size: 1.5rem;
+      font-size: 1.6rem;
       margin-right: 16px;
       background: var(--primary-light);
-      width: 44px;
-      height: 44px;
+      width: 48px;
+      height: 48px;
       display: flex;
       align-items: center;
       justify-content: center;
-      border-radius: 10px;
+      border-radius: 12px;
     }
-    .menu-text { flex: 1; letter-spacing: 0.04em; }
+    .menu-text {
+      flex: 1;
+      font-size: 1.1rem;
+      letter-spacing: 0.05em;
+    }
     .menu-sub {
       display: block;
       font-size: 0.8rem;
       font-weight: normal;
       letter-spacing: 0;
       color: var(--text-muted);
+      margin-top: 2px;
     }
-    .arrow { color: var(--primary); font-weight: bold; }
+    .arrow { color: var(--primary); font-weight: bold; font-size: 1.2rem; }
   </style>
 </head>
 <body>
 
   <header class="hero">
-    <div class="badge">2027 WINTER CAMP</div>
-    <h1>❄️ サークル冬合宿のしおり</h1>
-    <p>防寒対策をしっかりして楽しもう！</p>
+    <div class="badge">2027 WINTER</div>
+    <h1>🏂 Snowboard Camp 2027</h1>
+    <p>2027年2月20日(土) 〜 22日(月)</p>
   </header>
 
   <main class="container">
-    <!-- 基本情報 -->
-    <section class="card">
-      <h2>📌 POINT</h2>
-      <ul class="info-list">
-        <li><span>日程</span>2027年2月20日(土) 〜 22日(月)</li>
-        <li><span>集合</span>2月20日 08:00 〇〇駅 改札前</li>
-        <li><span>宿泊先</span>〇〇スノーリゾートホテル</li>
-        <li><span>参加費</span>20,000円（当日朝に回収）</li>
-      </ul>
-    </section>
-
-    <!-- 各ページへのリンク -->
     <nav class="menu-grid">
+      <a href="point.html" class="menu-btn">
+        <div class="menu-icon">📌</div>
+        <div class="menu-text">
+          POINT
+          <span class="menu-sub">集合場所・ゲレンデ・宿泊先情報</span>
+        </div>
+        <div class="arrow">→</div>
+      </a>
+
       <a href="schedule.html" class="menu-btn">
         <div class="menu-icon">🕒</div>
         <div class="menu-text">
@@ -136,20 +123,11 @@
         <div class="arrow">→</div>
       </a>
 
-      <a href="items.html" class="menu-btn">
+      <a href="item.html" class="menu-btn">
         <div class="menu-icon">🧤</div>
         <div class="menu-text">
-          ITEMS
-          <span class="menu-sub">防寒具・必須の持ち物リスト</span>
-        </div>
-        <div class="arrow">→</div>
-      </a>
-
-      <a href="info.html" class="menu-btn">
-        <div class="menu-icon">🏨</div>
-        <div class="menu-text">
-          HOTEL &amp; CONTACT
-          <span class="menu-sub">宿泊先・アクセス・緊急連絡先</span>
+          ITEM
+          <span class="menu-sub">スノボ用品・防寒具の持ち物リスト</span>
         </div>
         <div class="arrow">→</div>
       </a>
