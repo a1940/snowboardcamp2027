@@ -1,1 +1,197 @@
 
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ITEM | Snowboard Camp 2027</title>
+  <style>
+    :root {
+      --primary: #0284c7;
+      --primary-light: #e0f2fe;
+      --text: #1e293b;
+      --text-muted: #64748b;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans JP", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: 40px;
+    }
+    /* ヘッダー */
+    .header {
+      background: linear-gradient(135deg, #1e3a8a, #0284c7);
+      color: white;
+      padding: 40px 20px 56px;
+      text-align: center;
+      position: relative;
+    }
+    .back-btn {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      color: white;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: bold;
+      letter-spacing: 0.05em;
+      background: rgba(255, 255, 255, 0.15);
+      padding: 6px 14px;
+      border-radius: 999px;
+    }
+    .header h1 {
+      font-size: 1.6rem;
+      letter-spacing: 0.08em;
+      margin-top: 8px;
+    }
+    .header p {
+      font-size: 0.85rem;
+      opacity: 0.9;
+      margin-top: 4px;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: -28px auto 0;
+      padding: 0 16px;
+    }
+
+    /* カード */
+    .card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08);
+    }
+    .card h2 {
+      font-size: 1.05rem;
+      color: var(--primary);
+      border-bottom: 2px solid var(--primary-light);
+      padding-bottom: 8px;
+      margin-bottom: 12px;
+      letter-spacing: 0.04em;
+    }
+
+    /* チェックリスト */
+    .checklist { list-style: none; }
+    .checklist li {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+    }
+    .checklist li:last-child { border-bottom: none; padding-bottom: 0; }
+    .checklist input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      margin-right: 14px;
+      accent-color: var(--primary);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .checklist label {
+      flex: 1;
+      cursor: pointer;
+      font-size: 0.95rem;
+    }
+    .checklist input:checked + label {
+      text-decoration: line-through;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html" class="back-btn">← TOP</a>
+    <h1>ITEM</h1>
+    <p>持ち物リスト（チェックは自動保存されます）</p>
+  </header>
+
+  <main class="container" id="checklist">
+    <!-- 日用品 -->
+    <section class="card">
+      <h2>日用品</h2>
+      <ul class="checklist">
+        <li><input type="checkbox" id="daily1"><label for="daily1">雨具</label></li>
+        <li><input type="checkbox" id="daily2"><label for="daily2">カイロ</label></li>
+        <li><input type="checkbox" id="daily3"><label for="daily3">歯ブラシ</label></li>
+        <li><input type="checkbox" id="daily4"><label for="daily4">ハンカチ</label></li>
+        <li><input type="checkbox" id="daily5"><label for="daily5">ティッシュ</label></li>
+        <li><input type="checkbox" id="daily6"><label for="daily6">マスク</label></li>
+        <li><input type="checkbox" id="daily7"><label for="daily7">眼鏡・コンタクト</label></li>
+        <li><input type="checkbox" id="daily8"><label for="daily8">日焼け止め</label></li>
+        <li><input type="checkbox" id="daily9"><label for="daily9">ドライヤー</label></li>
+        <li><input type="checkbox" id="daily10"><label for="daily10">ヘアアイロン</label></li>
+        <li><input type="checkbox" id="daily11"><label for="daily11">シャンプー・コンディショナー</label></li>
+        <li><input type="checkbox" id="daily12"><label for="daily12">洗顔料・メイク落とし・化粧品</label></li>
+        <li><input type="checkbox" id="daily13"><label for="daily13">剃刀・髭剃り</label></li>
+        <li><input type="checkbox" id="daily14"><label for="daily14">くし・整髪料</label></li>
+        <li><input type="checkbox" id="daily15"><label for="daily15">生理用品</label></li>
+        <li><input type="checkbox" id="daily16"><label for="daily16">常備薬</label></li>
+        <li><input type="checkbox" id="daily17"><label for="daily17">ビニール袋</label></li>
+        <li><input type="checkbox" id="daily18"><label for="daily18">リフト券入れ（ウェアについている可能性有）</label></li>
+        <li><input type="checkbox" id="daily19"><label for="daily19">ハンガー</label></li>
+        <li><input type="checkbox" id="daily20"><label for="daily20">朝食</label></li>
+      </ul>
+    </section>
+
+    <!-- 電子機器 -->
+    <section class="card">
+      <h2>電子機器</h2>
+      <ul class="checklist">
+        <li><input type="checkbox" id="device1"><label for="device1">スマホ</label></li>
+        <li><input type="checkbox" id="device2"><label for="device2">充電器</label></li>
+        <li><input type="checkbox" id="device3"><label for="device3">モバイルバッテリー</label></li>
+      </ul>
+    </section>
+
+    <!-- 衣類 -->
+    <section class="card">
+      <h2>衣類</h2>
+      <ul class="checklist">
+        <li><input type="checkbox" id="cloth1"><label for="cloth1">インナーウェア（ヒートテック、パーカー等）</label></li>
+        <li><input type="checkbox" id="cloth2"><label for="cloth2">スキー・スノボ用靴下</label></li>
+        <li><input type="checkbox" id="cloth3"><label for="cloth3">着替え</label></li>
+        <li><input type="checkbox" id="cloth4"><label for="cloth4">下着・靴下</label></li>
+        <li><input type="checkbox" id="cloth5"><label for="cloth5">パジャマ</label></li>
+        <li><input type="checkbox" id="cloth6"><label for="cloth6">上着</label></li>
+        <li><input type="checkbox" id="cloth7"><label for="cloth7">バスタオル</label></li>
+        <li><input type="checkbox" id="cloth8"><label for="cloth8">ヒッププロテクター（必要な人）</label></li>
+        <li><input type="checkbox" id="cloth9"><label for="cloth9">ネックウォーマー</label></li>
+      </ul>
+    </section>
+
+    <!-- 貴重品 -->
+    <section class="card">
+      <h2>貴重品</h2>
+      <ul class="checklist">
+        <li><input type="checkbox" id="valuable1"><label for="valuable1">財布</label></li>
+        <li><input type="checkbox" id="valuable2"><label for="valuable2">レンタル料○○円</label></li>
+        <li><input type="checkbox" id="valuable3"><label for="valuable3">小物レンタル料（各○○円、レンタルする人のみ）</label></li>
+        <li><input type="checkbox" id="valuable4"><label for="valuable4">昼食代</label></li>
+        <li><input type="checkbox" id="valuable5"><label for="valuable5">マイナンバーカード</label></li>
+      </ul>
+    </section>
+  </main>
+
+  <script>
+    // チェック状態をブラウザに保存
+    const checkboxes = document.querySelectorAll('#checklist input[type="checkbox"]');
+    checkboxes.forEach(box => {
+      const saved = localStorage.getItem(box.id);
+      if (saved === 'true') box.checked = true;
+      box.addEventListener('change', () => {
+        localStorage.setItem(box.id, box.checked);
+      });
+    });
+  </script>
+
+</body>
+</html>
