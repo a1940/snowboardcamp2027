@@ -7,7 +7,6 @@
   <style>
     :root {
       --primary: #0284c7;
-      --primary-light: #e0f2fe;
       --text: #1e293b;
       --text-muted: #64748b;
       --bg: #f1f5f9;
@@ -24,28 +23,17 @@
     .hero {
       background: linear-gradient(135deg, #1e3a8a, #0284c7);
       color: white;
-      padding: 56px 20px 64px;
+      padding: 64px 20px 72px;
       text-align: center;
     }
-    .hero .badge {
-      display: inline-block;
-      background: rgba(255, 255, 255, 0.2);
-      padding: 4px 12px;
-      border-radius: 999px;
-      font-size: 0.8rem;
-      letter-spacing: 0.08em;
-      margin-bottom: 12px;
-    }
     .hero h1 {
-      font-size: 1.85rem;
-      letter-spacing: 0.03em;
-      margin-bottom: 10px;
+      font-size: 1.9rem;
+      letter-spacing: 0.04em;
     }
-    .hero p { font-size: 0.95rem; opacity: 0.95; }
 
     .container {
       max-width: 600px;
-      margin: -28px auto 40px;
+      margin: -32px auto 40px;
       padding: 0 16px;
     }
 
@@ -59,7 +47,7 @@
       display: flex;
       align-items: center;
       background: var(--card);
-      padding: 20px;
+      padding: 22px 24px;
       border-radius: 16px;
       text-decoration: none;
       color: var(--text);
@@ -68,21 +56,10 @@
       transition: transform 0.15s;
     }
     .menu-btn:active { transform: scale(0.98); }
-    .menu-icon {
-      font-size: 1.6rem;
-      margin-right: 16px;
-      background: var(--primary-light);
-      width: 48px;
-      height: 48px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border-radius: 12px;
-    }
     .menu-text {
       flex: 1;
-      font-size: 1.1rem;
-      letter-spacing: 0.05em;
+      font-size: 1.15rem;
+      letter-spacing: 0.06em;
     }
     .menu-sub {
       display: block;
@@ -98,15 +75,12 @@
 <body>
 
   <header class="hero">
-    <div class="badge">2027 WINTER</div>
-    <h1>🏂 Snowboard Camp 2027</h1>
-    <p>2027年2月20日(土) 〜 22日(月)</p>
+    <h1>Snowboard Camp 2027</h1>
   </header>
 
   <main class="container">
     <nav class="menu-grid">
       <a href="point.html" class="menu-btn">
-        <div class="menu-icon">📌</div>
         <div class="menu-text">
           POINT
           <span class="menu-sub">集合場所・ゲレンデ・宿泊先情報</span>
@@ -115,7 +89,6 @@
       </a>
 
       <a href="schedule.html" class="menu-btn">
-        <div class="menu-icon">🕒</div>
         <div class="menu-text">
           SCHEDULE
           <span class="menu-sub">1日目〜3日目のタイムスケジュール</span>
@@ -124,7 +97,6 @@
       </a>
 
       <a href="item.html" class="menu-btn">
-        <div class="menu-icon">🧤</div>
         <div class="menu-text">
           ITEM
           <span class="menu-sub">スノボ用品・防寒具の持ち物リスト</span>
