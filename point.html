@@ -5,144 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>POINT | Snowboard Camp 2027</title>
   <style>
-    :root {
-      --primary: #0284c7;
-      --primary-light: #e0f2fe;
-      --text: #1e293b;
-      --text-muted: #64748b;
-      --bg: #f1f5f9;
-      --card: #ffffff;
-      --border: #e2e8f0;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans JP", sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      padding-bottom: 40px;
-    }
-    /* ヘッダー */
-    .header {
-      background: linear-gradient(135deg, #1e3a8a, #0284c7);
-      color: white;
-      padding: 40px 20px 56px;
-      text-align: center;
-      position: relative;
-    }
-    .back-btn {
-      position: absolute;
-      top: 16px;
-      left: 16px;
-      color: white;
-      text-decoration: none;
-      font-size: 0.85rem;
-      font-weight: bold;
-      letter-spacing: 0.05em;
-      background: rgba(255, 255, 255, 0.15);
-      padding: 6px 14px;
-      border-radius: 999px;
-    }
-    .header h1 {
-      font-size: 1.6rem;
-      letter-spacing: 0.08em;
-      margin-top: 8px;
-    }
-    .header p {
-      font-size: 0.85rem;
-      opacity: 0.9;
-      margin-top: 4px;
-    }
-
-    .container {
-      max-width: 600px;
-      margin: -28px auto 0;
-      padding: 0 16px;
-    }
-
-    /* カード */
-    .card {
-      background: var(--card);
-      border-radius: 16px;
+      color: #1e293b;
+      line-height: 1.8;
       padding: 24px;
-      margin-bottom: 16px;
-      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08);
     }
-    .card h2 {
-      font-size: 1.05rem;
-      color: var(--primary);
-      border-bottom: 2px solid var(--primary-light);
-      padding-bottom: 8px;
-      margin-bottom: 14px;
-      letter-spacing: 0.04em;
-    }
-
-    /* 情報テーブル */
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.92rem;
-    }
-    th, td {
-      padding: 10px 4px;
-      border-bottom: 1px solid var(--border);
-      text-align: left;
-      vertical-align: top;
-    }
-    tr:last-child th, tr:last-child td {
-      border-bottom: none;
-      padding-bottom: 0;
-    }
-    th {
-      width: 32%;
-      color: var(--text-muted);
-      font-weight: normal;
-    }
-
-    /* 注意事項リスト */
-    .notes-list {
-      padding-left: 18px;
-      font-size: 0.92rem;
-    }
-    .notes-list li {
-      margin-bottom: 8px;
-    }
-    .notes-list li:last-child {
-      margin-bottom: 0;
+    ul {
+      padding-left: 20px;
     }
   </style>
 </head>
 <body>
-
-  <header class="header">
-    <a href="index.html" class="back-btn">← TOP</a>
-    <h1>POINT</h1>
-    <p>合宿の概要・ゲレンデ・宿泊先情報</p>
-  </header>
-
-  <main class="container">
-    <!-- 基本情報 -->
-    <section class="card">
-      <h2>合宿の概要</h2>
-      <table>
-        <tr><th>日程</th><td>2027年1月15日(金) 〜 1月17日(日)</td></tr>
-        <tr><th>集合時間</th><td>1月15日(金) 23:20</td></tr>
-        <tr><th>集合場所</th><td>池袋</td></tr>
-        <tr><th>ゲレンデ</th><td>竜王スキーパーク</td></tr>
-        <tr><th>宿泊先</th><td>ホテル竜王ヴィレッジ</td></tr>
-      </table>
-    </section>
-
-    <!-- 費用・食事のポイント -->
-    <section class="card">
-      <h2>費用・食事について</h2>
-      <ul class="notes-list">
-        <li><strong>レンタル補償料（全員）</strong>：1,000円 / 日（2日分 2,000円）</li>
-        <li><strong>1月16日(土)の朝食</strong>：各自持参</li>
-        <li><strong>昼食代</strong>：2日分を各自用意</li>
-      </ul>
-    </section>  
-  </main>
-
+  <ul>
+    <li>日程：1月15日(金)〜1月17日(日)</li>
+    <li>集合時間：23:20</li>
+    <li>集合場所：池袋</li>
+    <li>場所：竜王スキーパーク</li>
+    <li>ホテル：ホテル竜王ヴィレッジ</li>
+    <li>全員：レンタル補償料1000円/日(2日分2000円)</li>
+    <li>16日の朝食各自持参</li>
+    <li>昼食代2日分各自用意</li>
+  </ul>
 </body>
 </html>
