@@ -1,1 +1,151 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SCHEDULE | Snowboard Camp 2027</title>
+  <style>
+    :root {
+      --primary: #0284c7;
+      --text: #1e293b;
+      --text-muted: #64748b;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans JP", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    /* ヘッダー */
+    .hero {
+      background: linear-gradient(135deg, #1e3a8a, #0284c7);
+      color: white;
+      padding: 40px 20px 56px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 1.6rem;
+      letter-spacing: 0.06em;
+    }
+    .hero p {
+      font-size: 0.9rem;
+      opacity: 0.9;
+      margin-top: 4px;
+    }
 
+    .container {
+      max-width: 600px;
+      margin: -28px auto 40px;
+      padding: 0 16px;
+    }
+
+    /* 日程カード */
+    .day-card {
+      background: var(--card);
+      padding: 20px 24px;
+      border-radius: 16px;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08);
+      margin-bottom: 16px;
+    }
+    .day-title {
+      font-size: 1.1rem;
+      font-weight: bold;
+      color: var(--primary);
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 8px;
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .day-badge {
+      font-size: 0.75rem;
+      background: #e0f2fe;
+      color: var(--primary);
+      padding: 2px 10px;
+      border-radius: 999px;
+    }
+    .schedule-list {
+      list-style: none;
+    }
+    .schedule-list li {
+      padding: 8px 0;
+      border-bottom: 1px dashed #e2e8f0;
+      color: var(--text);
+    }
+    .schedule-list li:last-child {
+      border-bottom: none;
+    }
+    .placeholder {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    /* トップに戻るボタン */
+    .back-btn {
+      display: block;
+      text-align: center;
+      background: var(--card);
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: bold;
+      padding: 16px;
+      border-radius: 12px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+      margin-top: 24px;
+    }
+    .back-btn:active { transform: scale(0.98); }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <h1>SCHEDULE</h1>
+    <p>2027.1.15 (Fri) - 1.17 (Sun)</p>
+  </header>
+
+  <main class="container">
+    
+    <!-- 1日目 -->
+    <section class="day-card">
+      <div class="day-title">
+        <span>1月15日 (金)</span>
+        <span class="day-badge">Day 1</span>
+      </div>
+      <ul class="schedule-list">
+        <li class="placeholder">※ ここに予定を追加</li>
+      </ul>
+    </section>
+
+    <!-- 2日目 -->
+    <section class="day-card">
+      <div class="day-title">
+        <span>1月16日 (土)</span>
+        <span class="day-badge">Day 2</span>
+      </div>
+      <ul class="schedule-list">
+        <li class="placeholder">※ ここに予定を追加</li>
+      </ul>
+    </section>
+
+    <!-- 3日目 -->
+    <section class="day-card">
+      <div class="day-title">
+        <span>1月17日 (日)</span>
+        <span class="day-badge">Day 3</span>
+      </div>
+      <ul class="schedule-list">
+        <li class="placeholder">※ ここに予定を追加</li>
+      </ul>
+    </section>
+
+    <!-- 戻るボタン -->
+    <a href="index.html" class="back-btn">← トップページに戻る</a>
+
+  </main>
+
+</body>
+</html>
