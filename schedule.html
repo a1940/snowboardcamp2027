@@ -72,16 +72,21 @@
       list-style: none;
     }
     .schedule-list li {
-      padding: 8px 0;
+      padding: 10px 0;
       border-bottom: 1px dashed #e2e8f0;
       color: var(--text);
+      display: flex;
+      gap: 12px;
+      align-items: baseline;
     }
     .schedule-list li:last-child {
       border-bottom: none;
     }
-    .placeholder {
-      color: var(--text-muted);
-      font-size: 0.9rem;
+    .time {
+      font-weight: bold;
+      color: var(--primary);
+      min-width: 50px;
+      font-variant-numeric: tabular-nums;
     }
 
     /* トップに戻るボタン */
@@ -116,7 +121,8 @@
         <span class="day-badge">Day 1</span>
       </div>
       <ul class="schedule-list">
-        <li class="placeholder">※ ここに予定を追加</li>
+        <li><span class="time">23:20</span><span>池袋駅東口サンシャインバスターミナル 集合</span></li>
+        <li><span class="time">23:50</span><span>夜行バス出発</span></li>
       </ul>
     </section>
 
@@ -127,7 +133,15 @@
         <span class="day-badge">Day 2</span>
       </div>
       <ul class="schedule-list">
-        <li class="placeholder">※ ここに予定を追加</li>
+        <li><span class="time">05:30</span><span>バス着（竜王インフォメーションセンター）</span></li>
+        <li><span class="time">06:00</span><span>ホテル着</span></li>
+        <li><span class="time">06:30</span><span>レンタル開始</span></li>
+        <li><span class="time">08:15</span><span>滑走開始（写真撮影）</span></li>
+        <li><span class="time">16:00</span><span>ベースリフト乗り場付近集合</span></li>
+        <li><span class="time">16:15</span><span>ホテル着</span></li>
+        <li><span class="time">18:00</span><span>夕食</span></li>
+        <li><span class="time">20:00</span><span>宴会企画始</span></li>
+        <li><span class="time">22:00</span><span>宴会企画終</span></li>
       </ul>
     </section>
 
@@ -138,7 +152,15 @@
         <span class="day-badge">Day 3</span>
       </div>
       <ul class="schedule-list">
-        <li class="placeholder">※ ここに予定を追加</li>
+        <li><span class="time">07:30</span><span>朝食</span></li>
+        <li><span class="time">09:30</span><span>ホテル出発</span></li>
+        <li><span class="time">09:50</span><span>スキー場着</span></li>
+        <li><span class="time">10:00</span><span>フリータイム</span></li>
+        <li><span class="time">14:30</span><span>ベースリフト乗り場付近集合</span></li>
+        <li><span class="time">14:45</span><span>ホテル着（レンタル品返却）</span></li>
+        <li><span class="time">15:00</span><span>インフォメーションセンター着</span></li>
+        <li><span class="time">16:00</span><span>バス発（竜王インフォメーションセンター）</span></li>
+        <li><span class="time">21:45</span><span>池袋着</span></li>
       </ul>
     </section>
 
